@@ -18,4 +18,3 @@ JSimple.url.curUrl(); // returns the current url
 JSimple.url.encode("geo-mzn.github.io/bettermcf"); // returns geo-mzn.github.io%2Fbettermcf
 JSimple.url.decode("geo-mzn.github.io%2Fbettermcf"); // returns geo-mzn.github.io/bettermcf
 ```
-### This library is still pretty barebones, so you'll have to wait for new stuff or contribute.
